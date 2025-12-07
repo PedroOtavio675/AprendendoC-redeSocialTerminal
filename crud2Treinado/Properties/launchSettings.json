@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "crud2Treinado": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
